@@ -1,0 +1,302 @@
+.home{
+    margin: 0;
+    width: 100%;
+    height: 100%;
+
+    display: grid;
+    grid-template-rows: 50px calc(100% - 72px) 20px;
+}
+.home .home-header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--border-color);
+}
+.home .home-header img{
+    width: 120px;
+    height: 45px;
+    margin-left: 5px;
+}
+.home .home-header .info{
+    margin-right: 5px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.home .home-header .info img{
+    width: 28px;
+    height: 28px;
+    cursor: pointer;
+}
+.home .home-header .info img:hover{
+    opacity: 0.8;
+}
+.home .home-footer{
+    font-size: 8pt;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-top: 1px solid var(--border-color);
+}
+.home .home-workspace{
+    display: grid;
+    grid-template-columns: 200px calc(100% - 200px);
+}
+.home .home-workspace .home-menus{
+    background: var(--primary-blue);
+    color: white;
+    overflow: auto;
+}
+.home .home-workspace .home-menus ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.home .home-workspace .home-menus ul li{
+    height: 40px;
+    margin-top: 2px;
+    display: flex;
+    align-items: center;
+    border-left: 5px solid transparent;
+}
+.home .home-workspace .home-menus ul li:hover{
+    border-left: 5px solid var(--background);
+    cursor: pointer;
+    background: var(--primary-color);
+}
+.home .home-workspace .home-menus ul li.active{
+    border-left: 5px solid var(--background);
+    background: #8f4b1f;
+    font-weight: 600;
+}
+.home .home-workspace .home-menus ul li img{
+    height: 20px;
+    margin: 0 5px;
+}
+.home .home-workspace .home-content{
+    background: var(--background-secondary);
+    padding: 18px;
+    overflow: auto;
+}
+
+.home .home-workspace .home-content .default-panel{
+    background: var(--background);
+    border: 1px solid #d5bfa3;
+    border-radius: 12px;
+    padding: 18px;
+    color: #3f2d22;
+}
+
+.home .home-workspace .home-content .default-panel h3{
+    margin: 0 0 10px;
+    color: #6b3413;
+}
+
+.home .home-workspace .home-content .role-panel{
+    display: grid;
+    gap: 14px;
+}
+
+.home .home-workspace .home-content .role-panel h3{
+    margin: 0;
+    color: #6b3413;
+    letter-spacing: 0.4px;
+}
+
+.home .home-workspace .home-content .role-block{
+    background: var(--background);
+    border: 2px solid #d6c1a6;
+    border-radius: 12px;
+    padding: 14px 16px;
+    overflow-x: auto;
+}
+
+.home .home-workspace .home-content .role-block > label{
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 700;
+    color: #6b3413;
+}
+
+.home .home-workspace .home-content .row-inline{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.home .home-workspace .home-content .row-inline input,
+.home .home-workspace .home-content .row-inline select,
+.home .home-workspace .home-content .mapping-grid select{
+    height: 38px;
+    border: 1px solid #cdb89d;
+    border-radius: 8px;
+    padding: 0 12px;
+    background: #fff;
+    min-width: 180px;
+    max-width: 100%;
+    flex: 1 1 220px;
+}
+
+.home .home-workspace .home-content .row-inline input.minutes-input{
+    flex: 0 0 110px;
+    min-width: 90px;
+    max-width: 110px;
+}
+
+.home .home-workspace .home-content .row-inline button,
+.home .home-workspace .home-content .mapping-grid .map-btn{
+    height: 38px;
+    border: none;
+    border-radius: 8px;
+    padding: 0 18px;
+    background: var(--primary-green);
+    color: #fff;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.home .home-workspace .home-content .role-block table{
+    width: 100%;
+    min-width: 700px;
+}
+
+.home .home-workspace .home-content .role-block table th,
+.home .home-workspace .home-content .role-block table td{
+    white-space: nowrap;
+}
+
+.home .home-workspace .home-content .task-status-badge{
+    display: inline-flex;
+    align-items: center;
+    border-radius: 999px;
+    padding: 4px 10px;
+    font-size: 0.82rem;
+    font-weight: 700;
+}
+
+.home .home-workspace .home-content .task-status-badge.status-completed{
+    background: #dcfce7;
+    color: #166534;
+}
+
+.home .home-workspace .home-content .task-status-badge.status-pending{
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.home .home-workspace .home-content .task-status-badge.status-not-assigned{
+    background: #e5e7eb;
+    color: #4b5563;
+}
+
+.home .home-workspace .home-content .task-action-group{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.home .home-workspace .home-content .task-status-btn{
+    border: none;
+    border-radius: 999px;
+    padding: 6px 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.home .home-workspace .home-content .task-status-btn.pending{
+    background: #f59e0b;
+    color: #fff;
+}
+
+.home .home-workspace .home-content .task-status-btn.completed{
+    background: #16a34a;
+    color: #fff;
+}
+
+.home .home-workspace .home-content .task-status-btn.not-assigned{
+    background: #6b7280;
+    color: #fff;
+}
+
+.home .home-workspace .home-content .task-status-btn:hover{
+    opacity: 0.92;
+}
+
+.home .home-workspace .home-content .row-inline button:hover,
+.home .home-workspace .home-content .mapping-grid .map-btn:hover{
+    background: #9a3412;
+    cursor: pointer;
+}
+
+.home .home-workspace .home-content .role-list{
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.home .home-workspace .home-content .role-list p{
+    margin: 0;
+    color: #6b7280;
+}
+
+.home .home-workspace .home-content .role-list .role-chip{
+    border: 1px solid #d7bf9b;
+    background: #faefe0;
+    color: #7c2d12;
+    border-radius: 999px;
+    padding: 6px 12px;
+    font-weight: 600;
+}
+
+.home .home-workspace .home-content .role-list .role-chip:hover{
+    cursor: pointer;
+    background: #f6dfc2;
+}
+
+.home .home-workspace .home-content .mapping-grid{
+    display: grid;
+    grid-template-columns: minmax(180px, 230px) 1fr auto;
+    gap: 16px;
+    align-items: start;
+}
+
+.home .home-workspace .home-content .menu-checklist{
+    display: grid;
+    gap: 8px;
+}
+
+.home .home-workspace .home-content .menu-checklist label{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #3f2d22;
+    font-weight: 600;
+}
+
+.home .home-workspace .home-content .menu-checklist input[type="checkbox"]{
+    width: 18px;
+    height: 18px;
+}
+
+@media (max-width: 900px){
+    .home .home-workspace{
+        grid-template-columns: 170px calc(100% - 170px);
+    }
+
+    .home .home-workspace .home-content .mapping-grid{
+        grid-template-columns: 1fr;
+    }
+
+    .home .home-workspace .home-content .mapping-grid .map-btn{
+        width: 110px;
+    }
+
+    .home .home-workspace .home-content .row-inline input,
+    .home .home-workspace .home-content .row-inline select,
+    .home .home-workspace .home-content .row-inline button{
+        width: 100%;
+        flex: 1 1 100%;
+    }
+}
